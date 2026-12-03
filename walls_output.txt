@@ -1,0 +1,11 @@
+a/kappa= 0.2: kappa I=0.6664187887, quadrature error 1.48e-08
+a/kappa= 0.6: kappa I=0.4594938583, quadrature error 4.29e-10
+a/kappa= 1.0: kappa I=0.3407291876, quadrature error 3.72e-10
+a/kappa= 2.0: kappa I=0.2041295322, quadrature error 2.07e-10
+a/kappa=10.0: kappa I=0.0479229109, quadrature error 4.39e-11
+exact pressure ratio P_1/P_0=0.4338298757
+cosine invariant contact law: six generator moments passed
+one-swimmer strip, W=1, H=3, events=600000, seed=537
+  bulk density measured 0.274982, exact 0.274981
+  wall 0: arrival rate 0.088066, surface count 0.088035, mean force 0.069252, exact force 0.068745
+  wall 1: arrival rate 0.086595, surface count 0.087020, mean force 0.029554, exact force 0.029824

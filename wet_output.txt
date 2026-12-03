@@ -1,0 +1,10 @@
+graded compensated            head 2.4000000000  prediction 2.4000000000  tail flux 2.67e-45
+wall rate 0.5                 head 4.8000000000  prediction 4.8000000000  tail flux 9.76e-20
+wall rate 1                   head 2.4000000000  prediction 2.4000000000  tail flux 2.38e-38
+wall rate 2                   head 1.2000000000  prediction 1.2000000000  tail flux 1.42e-75
+single rate law, slope 0.6    head 1.8461538462  prediction 1.8461538462  tail flux 2.54e-25
+single rate law, slope 1.3    head 1.4545454545  prediction 1.4545454545  tail flux 5.64e-106
+redraw lower bound 0.10010771  normalization residual 2.22e-16
+wall kinetic BC 6.60e-11  kinetic PDE 8.19e-09  total stress divergence 2.51e-10
+patch excess 0.1514103207  cap 0.0159323186  sides 0.1354780023  closure 1.31e-10  full-period excess -3.65e-16
+All checks passed.

@@ -1,0 +1,5 @@
+compensated wall: exact min 4, max 4
+modified wall: exact min 4, max 17/4
+both extreme walls have incoming orientation fluxes 1/2, 1/2
+linked-wall Taylor tests: first 0, next -1/2
+four exact resolvent checks; p(1) = 5/3 at baseline p(0) = 2
